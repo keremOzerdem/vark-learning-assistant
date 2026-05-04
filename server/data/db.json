@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "078623d8-27e5-40ba-8158-a607ae991939",
+      "name": "Kerem Test",
+      "email": "kerem.test@example.com",
+      "passwordHash": "$2b$10$zf0XvC..P3cLN.W4yoQjduy6dtgmYBtRmjv5T0f.qPMapUMy7iI.y",
+      "createdAt": "2026-05-04T08:24:37.516Z"
+    },
+    {
+      "id": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "name": "Demo Test",
+      "email": "demo.test@example.com",
+      "passwordHash": "$2b$10$sFgTs8yEKowGpJbbY.x4yOILXxdlH12dtBl0s0OhaY8Fia5KB21MK",
+      "createdAt": "2026-05-04T09:30:00.000Z"
+    }
+  ],
+  "varkResults": [
+    {
+      "id": "bc22785a-5772-4efa-8aa8-7ef62d336196",
+      "userId": "078623d8-27e5-40ba-8158-a607ae991939",
+      "profile": {
+        "name": "Kerem Test",
+        "varkScores": {
+          "visual": 50,
+          "auditory": 25,
+          "kinesthetic": 25
+        },
+        "dominantStyle": "visual"
+      },
+      "createdAt": "2026-05-04T08:25:01.526Z"
+    },
+    {
+      "id": "10fe7f72-24c5-407d-a7ef-5073c574ada0",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 38,
+          "auditory": 13,
+          "kinesthetic": 50
+        },
+        "dominantStyle": "kinesthetic"
+      },
+      "createdAt": "2026-05-04T09:31:28.710Z"
+    },
+    {
+      "id": "dd816ef5-1923-46fd-9c43-75337dab9a11",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 100,
+          "auditory": 0,
+          "kinesthetic": 0
+        },
+        "dominantStyle": "visual"
+      },
+      "createdAt": "2026-05-04T09:46:07.290Z"
+    },
+    {
+      "id": "e73c7b69-a085-4436-a73b-79c151a0102e",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 0,
+          "auditory": 88,
+          "kinesthetic": 13
+        },
+        "dominantStyle": "auditory"
+      },
+      "createdAt": "2026-05-04T09:47:01.598Z"
+    },
+    {
+      "id": "076f3ac0-272c-4cde-80db-a5d006b5b08a",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 100,
+          "auditory": 0,
+          "kinesthetic": 0
+        },
+        "dominantStyle": "visual"
+      },
+      "createdAt": "2026-05-04T09:50:00.491Z"
+    },
+    {
+      "id": "bbd49839-1394-419d-a8e7-dd072ec7caf5",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 0,
+          "auditory": 0,
+          "kinesthetic": 100
+        },
+        "dominantStyle": "kinesthetic"
+      },
+      "createdAt": "2026-05-04T09:51:38.478Z"
+    },
+    {
+      "id": "2065a0f1-fcb0-474d-93a8-952872af7e1b",
+      "userId": "49a3a102-051f-4f34-a6f8-0d3d0ef6700a",
+      "profile": {
+        "name": "Demo Test",
+        "varkScores": {
+          "visual": 100,
+          "auditory": 0,
+          "kinesthetic": 0
+        },
+        "dominantStyle": "visual"
+      },
+      "createdAt": "2026-05-04T09:53:47.942Z"
+    }
+  ]
+}
